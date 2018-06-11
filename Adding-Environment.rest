@@ -1,0 +1,24 @@
+How to Create Environment
+*************************
+Pre-requisites
+^^^^^^^^^^^^^^
+1. User Account(`Sign-Up <http://www.google.com>`_)
+2. `Sign-in <http://www.google.com>`_
+
+3. `How to Create Project <http://www.google.com>`_
+
+You will see created new project in the Apps list after creating project.
+
+.. image:: https://github.com/PaladiBhanuPriya/Tripod-Documentation/raw/master/Directory/Created%20Apps%20in%20Home%20Page.jpg
+
+Tap on the newly created app to create environment. You will redirect to the Insights page where no environments are added with a message "Environment is not available. To create please click Upload Build".
+
+.. image:: https://github.com/PaladiBhanuPriya/Tripod-Documentation/raw/master/Directory/No%20Environments%20Page.jpg
+
+Tap on + icon at the right corner of the page to start creating new environment. Alert to enter environment details will open on this page. Enter environment name and identifier to submit details.
+
+After submitting environment details, you will land in insights of that app by default. You can see added environment at the top right corner of the page with dropdown icon.
+
+.. image:: https://github.com/PaladiBhanuPriya/Tripod-Documentation/raw/master/Directory/No_Insights_Page.jpg%20.png
+
+
