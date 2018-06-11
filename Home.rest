@@ -1,4 +1,6 @@
-# Get Started with Apps
+**********************
+Get Started with Apps
+**********************
 
 To get/view apps information in portal and to modify any of app settings you need to start with tripod.com. 
 
