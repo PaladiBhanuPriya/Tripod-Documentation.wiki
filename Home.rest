@@ -6,3 +6,10 @@ To get/view apps information in portal and to modify any of app settings you nee
 
 After immediate signup of your account, you will sign-in to the portal. User will land in apps page by default. If there are any created apps with this account, those apps display in the default apps page, else a message to configure applications will display. 
 
+.. image:: https://github.com/PaladiBhanuPriya/Tripod-Documentation/raw/master/Directory/Screen%20Shot%202018-06-08%20at%203.48.02%20PM.png
+    :width: 300px
+    :align: center
+    :height: 200px
+    
+In the screenshot, you will see all the android and ios apps which are configured. The grid Builds, Crashes, Pictures and Videos are tabs that take you to the related page of that app. The text android, ios at the top right of the card shows the app platform. The centre image of the card shows the app icon that was configured while creating application. The text in bold at top left of the card is app name.
+
