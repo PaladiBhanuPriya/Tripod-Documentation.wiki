@@ -13,3 +13,10 @@ After immediate signup of your account, you will sign-in to the portal. User wil
     
 In the screenshot, you will see all the android and ios apps which are configured. The grid Builds, Crashes, Pictures and Videos are tabs that take you to the related page of that app. The text android, ios at the top right of the card shows the app platform. The centre image of the card shows the app icon that was configured while creating application. The text in bold at top left of the card is app name.
 
+`How to Create Project <http://www.google.com>`_
+
+`How to Create Environment <http://www.google.com>`_
+
+`How to Upload Build <http://www.google.com>`_
+
+
