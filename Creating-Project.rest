@@ -1,0 +1,10 @@
+How to Create Project
+===============
+Pre-requisites
+^^^^^^^^^^^^^^
+1. User Account(`Sign-Up <http://www.google.com>`_)
+2. `Sign-in <http://www.google.com>`_
+
+You will see 'New Project' tab at the top bar of home page. 
+
+
