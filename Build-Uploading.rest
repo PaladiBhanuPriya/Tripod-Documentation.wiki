@@ -20,3 +20,5 @@ As this is newly added project and environment there are no added builds. You se
 After uploading build, "Build uploaded successfully" message displays in the alert. Tapping on close button, alert closes and you will redirect to the builds page with latest uploaded build at the top in the list.
 
 "Builds page screenshot"
+
+All the uploaded builds display as a list in the left side with build number. Tapping on the build, you can view all the build information like Build number, Build size, Build version, Release notes, Release time in the uploaded build. You can directly download the build from download button to install the application.
