@@ -1,0 +1,13 @@
+Profile
+*******
+
+User can view his/her profile from the dropdown menu of picture at the top right corner. Tapping on Profile option, user redirects to profile page where we can edit profile and save.
+
+Screenshot of profile dropdown and Profile page
+
+Profile page has two tabs Profile and Change Password
+
+Profile: In this page all are editable fields first name, last name, email, designation, phone number, notifications, image with a submit button at the bottom. User can edit his details whenever required.
+
+Change Password: User can change his password by giving current password and new password.
+
