@@ -1,0 +1,10 @@
+Sign-Up
+*******
+
+Launch the application www.gettripod.com. You will see home page of tripod. Tap on Signup button to create an account with Tripod. It redirects to the signup page where user need to enter all his/her details to create the account. 
+
+.. image :: https://github.com/PaladiBhanuPriya/Tripod-Documentation/raw/master/Directory/Signup_page.jpg
+
+After submitting details along with mail-id, an activation mail will be sent to the user signed up. On proper activation of the account, user will be able to sign-in the application with the created account.
+
+*screenshot of activation mail*
