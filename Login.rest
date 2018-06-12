@@ -1,0 +1,10 @@
+Sign-in
+*******
+
+After activation of email, user redirects to the portal where he/she can do sign-in. 
+
+.. image :: https://github.com/PaladiBhanuPriya/Tripod-Documentation/raw/master/Directory/Sign_inpage.jpg
+
+Enter email-id in username and password fields and tap on sign-in button. User will land in portal home page.
+
+.. image :: https://github.com/PaladiBhanuPriya/Tripod-Documentation/raw/master/Directory/Created%20Apps%20in%20Home%20Page.jpg
