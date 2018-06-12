@@ -1,0 +1,12 @@
+Crash Reports
+*************
+
+After creating the project and environment, and configuration of application with Tripod live engineering the crashes from the application you are using are listed and send to the portal.
+
+Screenshot of crashes page
+
+At the top the graph indicates the no. of crashes with respect to days, weeks, months and year.
+
+Below this, the list in the left hand side displays the crashes from the application. Tapping on any crash from the list, crash details displays on the right hand side.
+
+Details screenshot
