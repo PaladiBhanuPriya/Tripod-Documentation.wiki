@@ -11,10 +11,10 @@ You will see 'New Project' tab at the top bar of home page. 
 
 Tap on New Project to add a project. Enter App name and platform with app icon to submit the data.
 
-Tapping on 'Add' button, you will see the created app in the Apps list.
-
 .. image:: https://github.com/PaladiBhanuPriya/Tripod-Documentation/raw/master/Directory/Add%20New%20Project%20Popup.jpg
 
+Tapping on 'Add' button, you will see the created app in the Apps list in home page.
 
+.. image:: https://raw.githubusercontent.com/PaladiBhanuPriya/Tripod-Documentation/master/Directory/Created%20Apps%20in%20Home%20Page.jpg
 
 
