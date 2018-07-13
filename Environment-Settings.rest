@@ -1,12 +1,12 @@
 Environment Settings
 *************************
 
-After creating environment in the application, tap on Settings tab. This page will have all the app details along with key, access key, identifier, etc. 
+After creating environment in the application, tap on Settings tab. This page will have all the app details along with Environment ID, secret key, identifier, etc. 
 
-Side panel displays the information of crashes, picture reports, video reports and count of users.
+Side panel displays the count information of crashes, picture reports, video reports and count of users.
 
-You will see two tabs in settings page. General and Guests in environment settings page. In General tab, user can edit and save environment name and app identifier with submit button.And also can delete environment from here. In Guests tab, admin can add guest users for this application by entering mail-ids and submitting. 
+Below this environment details, fields for environment name, identifier and guests will display to edit and save environment name and app identifier with submit button. And also user can delete environment from Delete Environment button in this page. In Guests field, admin can add guest users for this application by entering mail-ids and submitting. 
 
-.. image:: https://github.com/PaladiBhanuPriya/Tripod-Documentation/raw/master/Directory/Environment_settings.jpg
+.. image:: https://raw.githubusercontent.com/PaladiBhanuPriya/Tripod-Documentation/master/Directory/Environment_settings.png
 
 
