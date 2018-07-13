@@ -1,11 +1,14 @@
 Profile
 *******
 
-User can view his/her profile from the dropdown menu of picture at the top right corner. Tapping on Profile option, user redirects to profile page where we can edit profile and save.
+User can view his/her profile from the dropdown menu of picture at the top right corner. 
 
-Screenshot of profile dropdown and Profile page
+.. image:: https://raw.githubusercontent.com/PaladiBhanuPriya/Tripod-Documentation/master/Directory/profile_dropdown.png
 
+Tapping on Profile option, user redirects to profile page where we can edit profile and save.
 Profile page has two tabs Profile and Change Password
+
+.. image:: https://raw.githubusercontent.com/PaladiBhanuPriya/Tripod-Documentation/master/Directory/profile_page.png
 
 Profile: In this page all are editable fields first name, last name, email, designation, phone number, notifications, image with a submit button at the bottom. User can edit his details whenever required.
 
