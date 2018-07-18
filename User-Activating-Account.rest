@@ -1,0 +1,14 @@
+***********************
+User Activating Account
+***********************
+Prerequisites
+=============
+User Creation
+
+After creating user from User Management, user will receive an email for accepting invitation. 
+
+.. image:: https://raw.githubusercontent.com/PaladiBhanuPriya/Tripod-Documentation/master/Directory/User_Invitation_Mail.png
+
+Tapping on "Accept Invitation" button user redirects to password reset link to configure password. Tapping on submit button user redirects to successful alert page with 'Login' button.
+
+.. image:: https://raw.githubusercontent.com/PaladiBhanuPriya/Tripod-Documentation/master/Directory/Configuring_Password.png
