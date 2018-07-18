@@ -7,9 +7,9 @@ Pre-requisites
 
 You will see 'New Project' tab at the top bar of home page. 
 
-.. image:: https://github.com/PaladiBhanuPriya/Tripod-Documentation/raw/master/Directory/New%20Project%20tab.jpg
+.. image:: https://raw.githubusercontent.com/PaladiBhanuPriya/Tripod-Documentation/master/Directory/Creating_Project.png
 
-Tap on New Project to add a project. Enter App name and platform with app icon to submit the data.
+Tap on New Project/Create New Project to add a project. Enter App name and platform with app icon to submit the data.
 
 .. image:: https://github.com/PaladiBhanuPriya/Tripod-Documentation/raw/master/Directory/Add%20New%20Project%20Popup.jpg
 
