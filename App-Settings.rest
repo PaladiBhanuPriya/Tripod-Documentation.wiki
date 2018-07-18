@@ -7,7 +7,12 @@ Creating Project
 
 Creating Environment
 
-After user creating environment, will land in Environment settings page. Tap on settings icon at the top right corner of the page, that icon refer to app settings. User will redirect to the app settings page where user can manage application preferences. App settings displays four tabs General, Guests, Jira and Users. 
+After user creating environment, will land in Environment settings page. Tap on settings icon at the top right corner of the page, that icon refer to app settings. User will redirect to the app settings page where user can manage application preferences. App settings displays three tabs General, Jira and Permissions. 
 
 .. image:: https://raw.githubusercontent.com/PaladiBhanuPriya/Tripod-Documentation/master/Directory/App_Settings.png
+
+General
+======= 
+In this tab, user can edit app name, app image and can add Guests to the application to receive crash mails and wont have access to the application.Delete application option is available in this tab. Only app owner and the user who has given rights to edit can manipulate these settings. User by default land in this page tapping on app settings icon.
+
 
