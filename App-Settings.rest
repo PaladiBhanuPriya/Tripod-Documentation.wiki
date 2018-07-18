@@ -1,0 +1,13 @@
+************
+App Settings
+************
+Prerequisites
+=============
+Creating Project
+
+Creating Environment
+
+After user creating environment, will land in Environment settings page. Tap on settings icon at the top right corner of the page, that icon refer to app settings. User will redirect to the app settings page where user can manage application preferences. App settings displays four tabs General, Guests, Jira and Users. 
+
+.. image:: https://raw.githubusercontent.com/PaladiBhanuPriya/Tripod-Documentation/master/Directory/App_Settings.png
+
