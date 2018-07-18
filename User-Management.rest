@@ -1,0 +1,12 @@
+*************
+User Creation
+*************
+Any admin can view users tab in the side bar of main menu. Tapping on Users tab, redirects to the list of users page with 'Invite User' button.
+
+.. image:: https://raw.githubusercontent.com/PaladiBhanuPriya/Tripod-Documentation/master/Directory/UserManagementscreen.png
+
+Clicking on Invite User button, Admin can add details of the user and can add user to the list. Here, username, first name, last name and designation are mandatory fields. Users who is having role of user wont see this Users tab at all in his account.
+
+.. image:: https://raw.githubusercontent.com/PaladiBhanuPriya/Tripod-Documentation/master/Directory/Inviting_NewUser.png
+
+Added user will get an invitation mail to activate account by resetting password from the mail.
