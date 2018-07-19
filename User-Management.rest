@@ -10,3 +10,7 @@ Clicking on Invite User button, Admin can add details of the user and can add us
 .. image:: https://raw.githubusercontent.com/PaladiBhanuPriya/Tripod-Documentation/master/Directory/Inviting_NewUser.png
 
 Added user will get an invitation mail to activate account by resetting password from the mail.
+Admin can able to delete the added user by editing. Tap on edit button, user details will be in editable mode with done, cancel and delete buttons. Tapping on delete button, user will be deleted from the list.
+
+.. image:: https://raw.githubusercontent.com/PaladiBhanuPriya/Tripod-Documentation/master/Directory/User_Deletion.png
+ 
