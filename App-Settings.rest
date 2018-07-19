@@ -3,9 +3,9 @@ App Settings
 ************
 Prerequisites
 =============
-Creating Project
+1. `How to Create Project <https://github.com/PaladiBhanuPriya/Tripod-Documentation/wiki/Creating-Project>`_
 
-Creating Environment
+2. `How to Create Environment <https://github.com/PaladiBhanuPriya/Tripod-Documentation/wiki/Adding-Environment>`_
 
 After user creating environment, will land in Environment settings page. Tap on settings icon at the top right corner of the page, that icon refer to app settings. User will redirect to the app settings page where user can manage application preferences. App settings displays three tabs General, Jira and Permissions. 
 
