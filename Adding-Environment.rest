@@ -5,7 +5,7 @@ Pre-requisites
 1. User Account(`Sign-Up <https://github.com/PaladiBhanuPriya/Tripod-Documentation/wiki/Account-Creation>`_)
 2. `Sign-in <https://github.com/PaladiBhanuPriya/Tripod-Documentation/wiki/Login>`_
 
-3. `How to Create Project <http://www.google.com>`_
+3. `How to Create Project <https://github.com/PaladiBhanuPriya/Tripod-Documentation/wiki/Creating-Project>`_
 
 You will see created new project in the Apps list after creating project.
 
