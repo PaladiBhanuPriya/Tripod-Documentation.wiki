@@ -7,4 +7,4 @@ Launch the application www.gettripod.com. You will see home page of tripod. Tap 
 
 After submitting details along with mail-id, an activation mail will be sent to the user signed up. On proper activation of the account, user will be able to sign-in the application with the created account.
 
-*screenshot of activation mail*
+.. image:: https://raw.githubusercontent.com/PaladiBhanuPriya/Tripod-Documentation/master/Directory/Activationmail.png
