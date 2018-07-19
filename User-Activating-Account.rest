@@ -3,7 +3,7 @@ User Activating Account
 ***********************
 Prerequisites
 =============
-https://github.com/PaladiBhanuPriya/Tripod-Documentation/wiki/User-Management
+1. `User Creation <https://github.com/PaladiBhanuPriya/Tripod-Documentation/wiki/User-Management>`_
 
 After creating user from User Management, user will receive an email for accepting invitation. 
 
