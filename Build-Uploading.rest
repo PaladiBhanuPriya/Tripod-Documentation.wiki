@@ -5,9 +5,9 @@ Pre-requisites
 1. User Account(`Sign-Up <https://github.com/PaladiBhanuPriya/Tripod-Documentation/wiki/Account-Creation>`_)
 2. `Sign-in <https://github.com/PaladiBhanuPriya/Tripod-Documentation/wiki/Login>`_
 
-3. `How to Create Project <http://www.google.com>`_
+3. `How to Create Project <https://github.com/PaladiBhanuPriya/Tripod-Documentation/wiki/Creating-Project>`_
 
-4. `How to Create Environment <http://www.google.com>`_
+4. `How to Create Environment <https://github.com/PaladiBhanuPriya/Tripod-Documentation/wiki/Adding-Environment>`_
 
 You will land in Insights of the application by default tapping on any app from the list. Tap on Builds section in the top bar to redirect to uploading build.
 
