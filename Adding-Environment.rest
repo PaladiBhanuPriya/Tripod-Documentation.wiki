@@ -2,7 +2,7 @@ How to Create Environment
 *************************
 Pre-requisites
 ^^^^^^^^^^^^^^
-1. User Account(`Sign-Up <http://www.google.com>`_)
+1. User Account(`Sign-Up <https://github.com/PaladiBhanuPriya/Tripod-Documentation/wiki/Account-Creation>`_)
 2. `Sign-in <http://www.google.com>`_
 
 3. `How to Create Project <http://www.google.com>`_
